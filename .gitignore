@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+
+# dlt / dltHub runtime state
+playground/.dlt/
+playground/data/
+*.duckdb
+*.duckdb.wal
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
